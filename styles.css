@@ -105,6 +105,7 @@ a, button { touch-action: manipulation; -webkit-tap-highlight-color: color-mix(i
 .skip:focus { top: 1rem; }
 
 /* ---------- Links in running text ---------- */
+.tools a, .more a { display: inline-block; padding-block: 0.2rem; }
 .prose a, .more a, .tools a, .project h3 a, .langs a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -177,8 +178,8 @@ h1 { font-weight: 500; line-height: 0.92; letter-spacing: -0.035em; font-size: c
 .hero-role { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.2; font-weight: 400; letter-spacing: -0.01em; max-width: 30ch; }
 .hero-sub { margin-top: 1.25rem; max-width: 56ch; color: var(--ink-soft); }
 .hero-open { margin-top: 1.25rem; font-style: italic; }
-.pen { position: relative; display: inline-block; white-space: nowrap; }
-.pen svg { max-width: none; position: absolute; left: -0.45em; top: -0.5em; width: calc(100% + 0.9em); height: calc(100% + 1em); overflow: visible; }
+.pen { position: relative; display: inline-block; white-space: nowrap; margin-left: 0.22em; }
+.pen svg { max-width: none; position: absolute; left: -0.22em; top: -0.45em; width: calc(100% + 0.44em); height: calc(100% + 0.9em); overflow: visible; }
 .pen path, .contact-mail path { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 2rem; }
 
@@ -265,7 +266,7 @@ h1 { font-weight: 500; line-height: 0.92; letter-spacing: -0.035em; font-size: c
 .project-plain .project-lang { grid-column: 1; }
 .project-plain .project-head, .project-plain h3 { grid-column: 1; }
 .project-plain .project-copy > p:not(.project-lang) { grid-column: 2; grid-row: 1 / span 3; max-width: 52ch; }
-.project-plain .project-copy > p.project-sub { grid-row: auto; }
+.project-plain .project-copy > p.project-sub { grid-column: 1; grid-row: auto; margin: 0.75rem 0 0; }
 .project-lang { font-size: 0.8125rem; color: var(--ink-soft); margin-bottom: 0.75rem; }
 .tag-private { margin-left: 0.5rem; padding: 0.05rem 0.45rem; border: 1px solid var(--ink-soft); border-radius: 2px; color: var(--ink); }
 .project-head { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 0.75rem; }

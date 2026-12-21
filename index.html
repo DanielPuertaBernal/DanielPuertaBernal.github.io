@@ -38,7 +38,8 @@
   <link rel="icon" href="assets/icon-32.png?v=3" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/icon-180.png?v=3">
   <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="preload" href="assets/fonts/newsreader-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=10">
 
   <script type="application/ld+json">
   {
@@ -68,10 +69,10 @@
     </button>
     <nav aria-label="Main">
       <ul id="nav-links" class="nav-links">
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#focus">Focus</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#stack">Stack</a></li>
         <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
@@ -100,7 +101,7 @@
           <div class="hero-copy">
             <p class="hero-role">I build AI tooling, full-stack software and the servers they run on.</p>
             <p class="hero-sub">Systems Engineering student at Universidad Católica de Oriente and Software Development Technologist (SENA). From neural networks to Docker Swarm clusters, I take ideas all the way to production.</p>
-            <p class="hero-open">Available for projects &amp; <span class="pen">internships<svg viewBox="0 0 200 64" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M14 36C8 18 62 7 112 8c52 1 86 13 80 29-6 17-66 21-118 15C38 48 6 43 12 24"/></svg></span>.</p>
+            <p class="hero-open">Available for projects &amp; <span class="pen">internships.<svg viewBox="0 0 200 64" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M14 36C8 18 62 7 112 8c52 1 86 13 80 29-6 17-66 21-118 15C38 48 6 43 12 24"/></svg></span></p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#projects">See my work</a>
               <a class="btn btn-ghost" href="assets/cv/Daniel-Puerta-Bernal-CV-EN.pdf" download>Download CV <span class="ico ico-down" aria-hidden="true"></span></a>
@@ -120,6 +121,112 @@
     </section>
 
     <div class="sheets">
+    <!-- PROJECTS -->
+    <section id="projects" class="sheet" aria-labelledby="proj-title">
+      <div class="container ledger">
+        <h2 id="proj-title" class="side">Selected work</h2>
+        <div class="body">
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter" data-filter="software" aria-pressed="false">Software</button>
+            <button type="button" class="filter" data-filter="games" aria-pressed="false">Games</button>
+            <p class="filter-count" id="filter-count" role="status"></p>
+          </div>
+
+          <ul class="projects">
+            <li class="project project-featured" data-tags="software">
+              <div class="project-copy">
+                <div class="project-head">
+                  <img class="project-logo" src="assets/taskline-logo.webp" width="56" height="56" alt="" loading="lazy" decoding="async">
+                  <h3><a href="https://github.com/DanielPuertaBernal/taskline" target="_blank" rel="noopener">Taskline<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                </div>
+                <p class="project-lang">QML · Python · Windows</p>
+                <p>A daily task progress bar for your desktop: Omarchy bar widget (Taskwarrior) + Windows app.</p>
+                <ul class="tags" aria-label="Built with">
+                  <li>QML</li><li>Python</li><li>Tkinter</li><li>PyInstaller</li><li>Taskwarrior</li><li>GitHub Actions</li>
+                </ul>
+                <div class="project-links">
+                  <a class="btn btn-primary" href="https://github.com/DanielPuertaBernal/taskline/releases/latest" target="_blank" rel="noopener">Download <span class="ico ico-down" aria-hidden="true"></span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                  <a class="btn btn-ghost" href="https://github.com/DanielPuertaBernal/taskline" target="_blank" rel="noopener">Source <span class="ico ico-out" aria-hidden="true"></span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+              </div>
+              <figure class="print">
+                <img src="assets/taskline-panel.webp" width="800" height="395" alt="Taskline panel on Omarchy: a donut chart showing 25% of today's tasks done next to the task list" loading="lazy" decoding="async">
+                <figcaption>Taskline panel on Omarchy</figcaption>
+              </figure>
+            </li>
+            <li class="project project-plain" data-tags="software">
+              <div class="project-copy">
+                <div class="project-head">
+                  <img class="project-logo" src="assets/projects/nagare-logo.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
+                  <h3><a href="https://github.com/DanielPuertaBernal/nagare" target="_blank" rel="noopener">nagare<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                </div>
+                <p class="project-lang">Rust · CLI · TUI</p>
+                <p>Fast YouTube video and audio downloader for Linux and Windows: songs, playlists, channels and M3U lists, with a concurrent queue, embedded metadata and a live terminal UI.</p>
+              </div>
+            </li>
+            <li class="project project-plain" data-tags="software">
+              <div class="project-copy">
+                <div class="project-head">
+                  <img class="project-logo project-logo-plain" src="assets/projects/uco-seal.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
+                  <h3>SIGEM</h3>
+                </div>
+                <p class="project-lang">Angular · Django Ninja <span class="tag-private">Private</span></p>
+                <p class="project-sub" lang="es">Sistema Institucional de Gestión de Espacios y Mantenimiento</p>
+                <p>The system Universidad Católica de Oriente uses to manage classrooms, keys, equipment and maintenance. My idea, designed and built collaboratively: an Angular frontend on top of a Django Ninja API.</p>
+              </div>
+            </li>
+            <li class="project project-featured" data-tags="software">
+              <div class="project-copy">
+                <div class="project-head">
+                  <img class="project-logo" src="assets/projects/rumbo-icon.webp" width="56" height="56" alt="" loading="lazy" decoding="async">
+                  <h3><a href="https://github.com/DanielPuertaBernal/rumbo" target="_blank" rel="noopener">rumbo<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                </div>
+                <p class="project-lang">Flutter · SQLite · Android</p>
+                <p>Local-first Android app for tasks, subtasks and goals. Type one line like “Informe viernes !alta” and it understands the date and the priority. Includes a stats dashboard and daily reminders.</p>
+                <ul class="tags" aria-label="Built with">
+                  <li>Flutter</li><li>Dart</li><li>Riverpod</li><li>SQLite</li><li>fl_chart</li>
+                </ul>
+                <div class="project-links">
+                  <a class="btn btn-primary" href="https://github.com/DanielPuertaBernal/rumbo/releases/download/v1.0.0/rumbo-1.0.0.apk">Download APK <span class="ico ico-down" aria-hidden="true"></span></a>
+                  <a class="btn btn-ghost" href="https://github.com/DanielPuertaBernal/rumbo" target="_blank" rel="noopener">Source <span class="ico ico-out" aria-hidden="true"></span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+              </div>
+              <figure class="print print-phones">
+                <div class="phones">
+                  <img src="assets/projects/rumbo-goal.webp" width="360" height="780" alt="Rumbo goal screen: a goal at 33% with its steps, priority and dates" loading="lazy" decoding="async">
+                  <img src="assets/projects/rumbo-quick-add.webp" width="360" height="780" alt="Rumbo quick capture: typing “Llamar al banco viernes !alta” fills the date and priority" loading="lazy" decoding="async">
+                </div>
+                <figcaption>rumbo: a goal with its steps, and one-line quick capture</figcaption>
+              </figure>
+            </li>
+            <li class="project project-featured" data-tags="games">
+              <div class="project-copy">
+                <h3><a href="https://github.com/DanielPuertaBernal/hexfall" target="_blank" rel="noopener">hexfall<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                <p class="project-lang">C# · Unity 6</p>
+                <p>3D arena fighting game: wizards duel on a floating island. Unity 6 (URP), gamepad-first, from 1v1 up to 1v3 against AI.</p>
+                <ul class="tags" aria-label="Built with">
+                  <li>C#</li><li>Unity 6</li><li>URP</li><li>Input System</li>
+                </ul>
+              </div>
+              <figure class="print">
+                <img src="assets/projects/hexfall-arena.webp" width="960" height="536" alt="Hexfall concept art: a ruined arena on a floating island above the clouds" loading="lazy" decoding="async">
+                <figcaption>hexfall concept art</figcaption>
+              </figure>
+            </li>
+            <li class="project project-plain" data-tags="software">
+              <div class="project-copy">
+                <h3><a href="https://github.com/DanielPuertaBernal/inventario-movil" target="_blank" rel="noopener">inventario-movil<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                <p class="project-lang">Kotlin · Android</p>
+                <p>Android inventory app for a store: products, stock levels and movements.</p>
+              </div>
+            </li>
+          </ul>
+          <p class="more"><a href="https://github.com/DanielPuertaBernal?tab=repositories" target="_blank" rel="noopener">More on GitHub <span class="ico ico-out" aria-hidden="true"></span><span class="visually-hidden"> (opens in a new tab)</span></a></p>
+        </div>
+      </div>
+    </section>
+
     <!-- ABOUT -->
     <section id="about" class="sheet" aria-labelledby="about-title">
       <div class="container ledger">
@@ -238,112 +345,6 @@
             </div>
           </li>
         </ol>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="sheet" aria-labelledby="proj-title">
-      <div class="container ledger">
-        <h2 id="proj-title" class="side">Selected work</h2>
-        <div class="body">
-          <div class="filters" role="group" aria-label="Filter projects">
-            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
-            <button type="button" class="filter" data-filter="software" aria-pressed="false">Software</button>
-            <button type="button" class="filter" data-filter="games" aria-pressed="false">Games</button>
-            <p class="filter-count" id="filter-count" role="status"></p>
-          </div>
-
-          <ul class="projects">
-            <li class="project project-featured" data-tags="software">
-              <div class="project-copy">
-                <p class="project-lang">QML · Python · Windows</p>
-                <div class="project-head">
-                  <img class="project-logo" src="assets/taskline-logo.webp" width="56" height="56" alt="" loading="lazy" decoding="async">
-                  <h3><a href="https://github.com/DanielPuertaBernal/taskline" target="_blank" rel="noopener">Taskline<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-                </div>
-                <p>A daily task progress bar for your desktop: Omarchy bar widget (Taskwarrior) + Windows app.</p>
-                <ul class="tags" aria-label="Built with">
-                  <li>QML</li><li>Python</li><li>Tkinter</li><li>PyInstaller</li><li>Taskwarrior</li><li>GitHub Actions</li>
-                </ul>
-                <div class="project-links">
-                  <a class="btn btn-primary" href="https://github.com/DanielPuertaBernal/taskline/releases/latest" target="_blank" rel="noopener">Download <span class="ico ico-down" aria-hidden="true"></span><span class="visually-hidden"> (opens in a new tab)</span></a>
-                  <a class="btn btn-ghost" href="https://github.com/DanielPuertaBernal/taskline" target="_blank" rel="noopener">Source <span class="ico ico-out" aria-hidden="true"></span><span class="visually-hidden"> (opens in a new tab)</span></a>
-                </div>
-              </div>
-              <figure class="print">
-                <img src="assets/taskline-panel.webp" width="800" height="395" alt="Taskline panel on Omarchy: a donut chart showing 25% of today's tasks done next to the task list" loading="lazy" decoding="async">
-                <figcaption>Taskline panel on Omarchy</figcaption>
-              </figure>
-            </li>
-            <li class="project project-plain" data-tags="software">
-              <div class="project-copy">
-                <p class="project-lang">Rust · CLI · TUI</p>
-                <div class="project-head">
-                  <img class="project-logo" src="assets/projects/nagare-logo.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
-                  <h3><a href="https://github.com/DanielPuertaBernal/nagare" target="_blank" rel="noopener">nagare<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-                </div>
-                <p>Fast YouTube video and audio downloader for Linux and Windows: songs, playlists, channels and M3U lists, with a concurrent queue, embedded metadata and a live terminal UI.</p>
-              </div>
-            </li>
-            <li class="project project-plain" data-tags="software">
-              <div class="project-copy">
-                <p class="project-lang">Angular · Django Ninja <span class="tag-private">Private</span></p>
-                <div class="project-head">
-                  <img class="project-logo project-logo-plain" src="assets/projects/uco-seal.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
-                  <h3>SIGEM</h3>
-                </div>
-                <p class="project-sub" lang="es">Sistema Institucional de Gestión de Espacios y Mantenimiento</p>
-                <p>The system Universidad Católica de Oriente uses to manage classrooms, keys, equipment and maintenance. My idea, designed and built collaboratively: an Angular frontend on top of a Django Ninja API.</p>
-              </div>
-            </li>
-            <li class="project project-featured" data-tags="software">
-              <div class="project-copy">
-                <p class="project-lang">Flutter · SQLite · Android</p>
-                <div class="project-head">
-                  <img class="project-logo" src="assets/projects/rumbo-icon.webp" width="56" height="56" alt="" loading="lazy" decoding="async">
-                  <h3><a href="https://github.com/DanielPuertaBernal/rumbo" target="_blank" rel="noopener">rumbo<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-                </div>
-                <p>Local-first Android app for tasks, subtasks and goals. Type one line like “Informe viernes !alta” and it understands the date and the priority. Includes a stats dashboard and daily reminders.</p>
-                <ul class="tags" aria-label="Built with">
-                  <li>Flutter</li><li>Dart</li><li>Riverpod</li><li>SQLite</li><li>fl_chart</li>
-                </ul>
-                <div class="project-links">
-                  <a class="btn btn-primary" href="https://github.com/DanielPuertaBernal/rumbo/releases/download/v1.0.0/rumbo-1.0.0.apk">Download APK <span class="ico ico-down" aria-hidden="true"></span></a>
-                  <a class="btn btn-ghost" href="https://github.com/DanielPuertaBernal/rumbo" target="_blank" rel="noopener">Source <span class="ico ico-out" aria-hidden="true"></span><span class="visually-hidden"> (opens in a new tab)</span></a>
-                </div>
-              </div>
-              <figure class="print print-phones">
-                <div class="phones">
-                  <img src="assets/projects/rumbo-goal.webp" width="360" height="780" alt="Rumbo goal screen: a goal at 33% with its steps, priority and dates" loading="lazy" decoding="async">
-                  <img src="assets/projects/rumbo-quick-add.webp" width="360" height="780" alt="Rumbo quick capture: typing “Llamar al banco viernes !alta” fills the date and priority" loading="lazy" decoding="async">
-                </div>
-                <figcaption>rumbo: a goal with its steps, and one-line quick capture</figcaption>
-              </figure>
-            </li>
-            <li class="project project-featured" data-tags="games">
-              <div class="project-copy">
-                <p class="project-lang">C# · Unity 6</p>
-                <h3><a href="https://github.com/DanielPuertaBernal/hexfall" target="_blank" rel="noopener">hexfall<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-                <p>3D arena fighting game: wizards duel on a floating island. Unity 6 (URP), gamepad-first, from 1v1 up to 1v3 against AI.</p>
-                <ul class="tags" aria-label="Built with">
-                  <li>C#</li><li>Unity 6</li><li>URP</li><li>Input System</li>
-                </ul>
-              </div>
-              <figure class="print">
-                <img src="assets/projects/hexfall-arena.webp" width="960" height="536" alt="Hexfall concept art: a ruined arena on a floating island above the clouds" loading="lazy" decoding="async">
-                <figcaption>hexfall concept art</figcaption>
-              </figure>
-            </li>
-            <li class="project project-plain" data-tags="software">
-              <div class="project-copy">
-                <p class="project-lang">Kotlin · Android</p>
-                <h3><a href="https://github.com/DanielPuertaBernal/inventario-movil" target="_blank" rel="noopener">inventario-movil<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
-                <p>Android inventory app for a store: products, stock levels and movements.</p>
-              </div>
-            </li>
-          </ul>
-          <p class="more"><a href="https://github.com/DanielPuertaBernal?tab=repositories" target="_blank" rel="noopener">More on GitHub <span class="ico ico-out" aria-hidden="true"></span><span class="visually-hidden"> (opens in a new tab)</span></a></p>
-        </div>
       </div>
     </section>
 

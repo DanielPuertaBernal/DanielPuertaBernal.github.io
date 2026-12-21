@@ -94,9 +94,9 @@ One ink, one paper, one signal. Two themes with the same structure.
 
 ## Layout
 
-A ledger. Below the hero every section is a two-column page: a 12rem left rail that holds the section title in italic (sticky while its section scrolls) and the content column to its right. A 1px thread runs down the gutter between them and fills in vermilion as the visitor scrolls (scroll-driven animation, absent in browsers without support and under reduced motion). Each section opens on a full-width ink rule with a small ring where it crosses the thread.
+A ledger. Below the hero the order is projects first (the work is what a visitor came for), then about, focus, experience, stack and contact. Every section is a two-column page: a 12rem left rail that holds the section title in italic (sticky while its section scrolls) and the content column to its right. A 1px thread runs down the gutter between them and fills in vermilion as the visitor scrolls (scroll-driven animation, absent in browsers without support and under reduced motion). Each section opens on a full-width ink rule with a small ring where it crosses the thread.
 
-Inside the content column rows are separated by hairline rules, not boxes: focus areas are rule-separated rows, experience is a dated log, projects are entries with a printed figure beside them, the stack is a typeset index with documentation links. Below 820px the rail folds into a heading above the content and the thread disappears.
+Inside the content column rows are separated by hairline rules, not boxes: focus areas are rule-separated rows, experience is a dated log, projects are entries with a printed figure beside them (name first, the mono language line sits under the title, never above it), the stack is a typeset index with documentation links. Below 820px the rail folds into a heading above the content and the thread disappears.
 
 ## Elevation & Depth
 
@@ -109,7 +109,7 @@ Square-ish: 2 to 3px radii on buttons, none on rules. App icons keep their own r
 ## Components
 
 - **Buttons:** serif label, 1.5px ink border, 3px radius, 44px tall. Primary is solid ink; hover turns vermilion. Icons are drawn once as masks and tinted by the text colour.
-- **Pen marks:** hand-drawn SVG strokes in vermilion: a loop around "internships" and an underline beneath the email. Each draws once (700 to 900 ms, exponential ease-out); static under reduced motion.
+- **Pen marks:** hand-drawn SVG strokes in vermilion: a loop around "internships." (clear of the "&" before it) and an underline beneath the email. Each draws once (700 to 900 ms, exponential ease-out); static under reduced motion.
 - **Now block:** a labelled definition list (mono label, serif value) between an ink rule and hairlines.
 - **Printed figure:** screenshot in a paper-raised frame, one-pixel rule, soft lifted shadow, mono caption.
 - **Filter:** mono text buttons, active one underlined in vermilion, a live count at the right, state kept in the URL.
