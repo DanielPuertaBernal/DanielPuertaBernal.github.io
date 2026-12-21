@@ -1,6 +1,6 @@
 # DanielPuertaBernal.github.io
 
-Personal developer portfolio of Daniel Puerta Bernal: AI, software development and infrastructure.
+Personal developer portfolio of Daniel Puerta Bernal: full-stack development (Angular, Django) and DevOps (Docker, Linux, CI/CD).
 
 Live: https://danielpuertabernal.github.io
 
