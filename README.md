@@ -11,7 +11,7 @@ Fonts come from Google Fonts (Space Grotesk, JetBrains Mono).
 
 - `index.html` — single-page content (semantic sections, meta + Open Graph tags)
 - `styles.css` — dark theme, layout, animations, `prefers-reduced-motion` support
-- `main.js` — hero network canvas, terminal typing, scroll reveal, project filters, mobile menu
+- `main.js` — theme toggle, one-shot terminal typing (click to skip), project filters, mobile menu
 - `assets/` — favicon and Open Graph image
 - `404.html` — not-found page
 

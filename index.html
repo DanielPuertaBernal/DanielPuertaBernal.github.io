@@ -42,7 +42,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
 
   <script type="application/ld+json">
   {
@@ -62,7 +62,6 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="progress" aria-hidden="true"><span></span></div>
 
   <header class="nav" id="top">
     <a class="brand" href="#top" aria-label="Daniel Puerta Bernal, back to top">
@@ -93,28 +92,27 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" aria-labelledby="hero-title">
-      <canvas id="net" aria-hidden="true"></canvas>
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-inner">
         <div class="hero-copy">
           <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Available for projects &amp; internships</p>
           <h1 id="hero-title">
-            <span class="hero-hello">Hi, I'm</span>
+            <span class="hero-hello">Hi, I’m</span>
             <span class="hero-name">Daniel Puerta&nbsp;Bernal</span>
           </h1>
           <p class="hero-role">
-            I build <span class="rotator" aria-live="off"><span class="rotator-word" data-words='["AI-powered tools","full-stack software","server infrastructure","things that ship"]'>AI-powered tools</span></span>
+            I build AI tooling, full-stack software and the servers they run on.
           </p>
           <p class="hero-sub">Systems Engineering student at Universidad Católica de Oriente and Software Development Technologist (SENA). From neural networks to Docker Swarm clusters, I take ideas all the way to production.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">See my work <span aria-hidden="true">→</span></a>
+            <a class="btn btn-primary" href="#projects">See my work</a>
             <a class="btn btn-linkedin" href="https://www.linkedin.com/in/danielpuertabernal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.66 4.79 6.12V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg>LinkedIn</a>
             <a class="btn-icon" href="https://github.com/DanielPuertaBernal" target="_blank" rel="noopener" aria-label="GitHub profile (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
             <a class="btn-icon" href="mailto:danielpuerta5789@gmail.com" aria-label="Email danielpuerta5789@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3zM5.6 7 12 11.2 18.4 7z"/></svg></a>
           </div>
         </div>
 
-        <div class="terminal reveal" role="img" aria-label="Terminal animation showing a deployment: tests pass, a Docker image is built, and a service is rolled out with three replicas behind HTTPS.">
+        <div class="terminal" role="img" aria-label="Terminal animation showing a deployment: tests pass, a Docker image is built, and a service is rolled out with three replicas behind HTTPS.">
           <div class="terminal-bar" aria-hidden="true">
             <span></span><span></span><span></span>
             <p>daniel@prod: ~/deploy</p>
@@ -122,23 +120,21 @@
           <pre class="terminal-body" aria-hidden="true"><code id="term"></code><span class="caret"></span></pre>
         </div>
       </div>
-      <a class="scroll-hint" href="#about" aria-label="Scroll to About"><span></span></a>
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="section" aria-labelledby="about-title">
       <div class="container about-grid">
         <div>
-          <p class="kicker reveal">01 / about</p>
-          <h2 id="about-title" class="reveal">Turning complex requirements into products that <em>work</em>.</h2>
+          <h2 id="about-title">Turning complex requirements into products that work.</h2>
         </div>
         <div class="about-text">
-          <p class="reveal">I'm passionate about building software and innovative technology solutions. I design web applications, backend services and microservices, and I enjoy the whole path: understanding the problem, modelling the domain, writing the code, testing it and deploying it on servers I maintain.</p>
-          <p class="reveal">I care about code quality and continuous improvement, and I bring problem solving, adaptability and teamwork to every project. Lately I've been working with AI coding agents, local LLMs and container orchestration.</p>
-          <ul class="stats reveal" aria-label="Highlights">
-            <li><strong data-count="10">10</strong><span>th semester, Systems Engineering</span></li>
-            <li><strong data-count="3">3</strong><span>+ years building university systems</span></li>
-            <li><strong data-count="15">15</strong><span>+ repositories on GitHub</span></li>
+          <p>I’m passionate about building software and innovative technology solutions. I design web applications, backend services and microservices, and I enjoy the whole path: understanding the problem, modelling the domain, writing the code, testing it and deploying it on servers I maintain.</p>
+          <p>I care about code quality and continuous improvement, and I bring problem solving, adaptability and teamwork to every project. Lately I’ve been working with AI coding agents, local LLMs and container orchestration.</p>
+          <ul class="stats" aria-label="Highlights">
+            <li><strong>10</strong><span>th semester, Systems Engineering</span></li>
+            <li><strong>3</strong><span>+ years building university systems</span></li>
+            <li><strong>15</strong><span>+ repositories on GitHub</span></li>
           </ul>
         </div>
       </div>
@@ -147,10 +143,9 @@
     <!-- PILLARS -->
     <section id="pillars" class="section" aria-labelledby="pillars-title">
       <div class="container">
-        <p class="kicker reveal">02 / focus</p>
-        <h2 id="pillars-title" class="reveal">Three pillars, one engineer.</h2>
+        <h2 id="pillars-title">What I work on.</h2>
         <div class="pillars">
-          <article class="pillar reveal" style="--accent: var(--violet)">
+          <article class="pillar" style="--accent: var(--violet)">
             <div class="pillar-icon" aria-hidden="true">
               <svg viewBox="0 0 48 48"><circle cx="12" cy="14" r="4"/><circle cx="36" cy="10" r="4"/><circle cx="24" cy="26" r="5"/><circle cx="10" cy="38" r="4"/><circle cx="38" cy="36" r="4"/><path d="M15 16l6 7M33 13l-6 9M21 29l-8 7M27 29l8 5"/></svg>
             </div>
@@ -164,7 +159,7 @@
             </ul>
           </article>
 
-          <article class="pillar reveal" style="--accent: var(--cyan)">
+          <article class="pillar" style="--accent: var(--cyan)">
             <div class="pillar-icon" aria-hidden="true">
               <svg viewBox="0 0 48 48"><path d="M17 14L7 24l10 10M31 14l10 10-10 10M27 9l-6 30"/></svg>
             </div>
@@ -179,7 +174,7 @@
             </ul>
           </article>
 
-          <article class="pillar reveal" style="--accent: var(--green)">
+          <article class="pillar" style="--accent: var(--green)">
             <div class="pillar-icon" aria-hidden="true">
               <svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="10" rx="2"/><rect x="8" y="22" width="32" height="10" rx="2"/><path d="M14 13h2M14 27h2M24 32v8M14 40h20"/></svg>
             </div>
@@ -200,11 +195,10 @@
     <!-- EXPERIENCE -->
     <section id="experience" class="section" aria-labelledby="exp-title">
       <div class="container">
-        <p class="kicker reveal">03 / journey</p>
-        <h2 id="exp-title" class="reveal">Experience &amp; education.</h2>
+        <h2 id="exp-title">Experience &amp; education.</h2>
 
         <ol class="timeline">
-          <li class="tl-item reveal">
+          <li class="tl-item">
             <span class="tl-date">Now</span>
             <div class="tl-card">
               <h3>IT Intern</h3>
@@ -212,7 +206,7 @@
               <p>Deploying and maintaining institutional applications on Linux servers: containers, reverse proxies, CI/CD pipelines and monitoring.</p>
             </div>
           </li>
-          <li class="tl-item reveal">
+          <li class="tl-item">
             <span class="tl-date">Feb 2023 – Jun 2026</span>
             <div class="tl-card">
               <h3>Student Assistant (Monitor)</h3>
@@ -225,7 +219,7 @@
               </ul>
             </div>
           </li>
-          <li class="tl-item reveal">
+          <li class="tl-item">
             <span class="tl-date">Research</span>
             <div class="tl-card">
               <h3>Research Assistant · COGNICARE</h3>
@@ -233,14 +227,14 @@
               <p>Critical reading module: training plans and performance reports for university students.</p>
             </div>
           </li>
-          <li class="tl-item reveal">
+          <li class="tl-item">
             <span class="tl-date">2022 – present</span>
             <div class="tl-card">
               <h3>B.Sc. Systems Engineering</h3>
               <p class="tl-org">Universidad Católica de Oriente · 10th semester</p>
             </div>
           </li>
-          <li class="tl-item reveal">
+          <li class="tl-item">
             <span class="tl-date">2020 – 2021</span>
             <div class="tl-card">
               <h3>Software Development Technician</h3>
@@ -255,19 +249,18 @@
     <!-- PROJECTS -->
     <section id="projects" class="section" aria-labelledby="proj-title">
       <div class="container">
-        <p class="kicker reveal">04 / projects</p>
-        <h2 id="proj-title" class="reveal">Selected work.</h2>
+        <h2 id="proj-title">Selected work.</h2>
 
-        <div class="filters reveal" role="group" aria-label="Filter projects">
-          <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter" data-filter="ai" aria-pressed="false">AI &amp; Data</button>
-          <button class="filter" data-filter="software" aria-pressed="false">Software</button>
-          <button class="filter" data-filter="infra" aria-pressed="false">Infrastructure</button>
-          <button class="filter" data-filter="games" aria-pressed="false">Games</button>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI &amp; Data</button>
+          <button type="button" class="filter" data-filter="software" aria-pressed="false">Software</button>
+          <button type="button" class="filter" data-filter="infra" aria-pressed="false">Infrastructure</button>
+          <button type="button" class="filter" data-filter="games" aria-pressed="false">Games</button>
         </div>
 
         <ul class="projects">
-          <li class="project project-featured reveal" data-tags="software">
+          <li class="project project-featured" data-tags="software">
             <div class="project-copy">
               <div class="project-top"><span class="project-lang">QML · Python · Windows</span><span class="badge badge-featured">Featured</span></div>
               <div class="project-head">
@@ -287,97 +280,89 @@
               <img src="assets/taskline-panel.webp" width="800" height="395" alt="Taskline panel on Omarchy: a donut chart showing 25% of today's tasks done next to the task list" loading="lazy" decoding="async">
             </figure>
           </li>
-          <li class="project reveal" data-tags="software">
+          <li class="project" data-tags="software">
             <div class="project-top"><span class="project-lang">Rust · CLI · TUI</span></div>
             <h3><a href="https://github.com/DanielPuertaBernal/nagare" target="_blank" rel="noopener">nagare</a></h3>
             <p>Fast YouTube video and audio downloader for Linux and Windows: songs, playlists, channels and M3U lists, with a concurrent queue, embedded metadata and a live terminal UI.</p>
           </li>
-          <li class="project reveal" data-tags="software">
+          <li class="project" data-tags="software">
             <div class="project-top"><span class="project-lang">Flutter · SQLite · Android</span><span class="badge">Private</span></div>
             <h3>rumbo</h3>
             <p>Local-first Android app for tasks, subtasks and goals, with one-line quick capture that understands dates and priorities, a stats dashboard and daily reminders.</p>
           </li>
-          <li class="project reveal" data-tags="software">
+          <li class="project" data-tags="software">
             <div class="project-top"><span class="project-lang">JavaScript · DDD</span><span class="badge">Private</span></div>
             <h3>llavero-uco</h3>
             <p>Management system for keys, equipment and classrooms at the university. Backend, frontend and a Domain-Driven Design model, evolving the original key-loan system.</p>
           </li>
-          <li class="project reveal" data-tags="ai">
+          <li class="project" data-tags="ai">
             <div class="project-top"><span class="project-lang">Python · TensorFlow</span></div>
             <h3><a href="https://github.com/DanielPuertaBernal/estadistica-3" target="_blank" rel="noopener">estadistica-3</a></h3>
             <p>Data cleaning, exploratory analysis and a neural network that estimates salaries from the Stack Overflow developer survey.</p>
           </li>
-          <li class="project reveal" data-tags="infra">
+          <li class="project" data-tags="infra">
             <div class="project-top"><span class="project-lang">Docker Swarm</span></div>
             <h3><a href="https://github.com/DanielPuertaBernal/laboratorio-clusters" target="_blank" rel="noopener">laboratorio-clusters</a></h3>
             <p>Building a Docker Swarm cluster with replicated services and load balancing through the routing mesh.</p>
           </li>
-          <li class="project reveal" data-tags="software">
+          <li class="project" data-tags="software">
             <div class="project-top"><span class="project-lang">Python</span></div>
             <h3><a href="https://github.com/DanielPuertaBernal/compilador" target="_blank" rel="noopener">compilador</a></h3>
             <p>A compiler that translates a context-free grammar written in Spanish into TypeScript code.</p>
           </li>
-          <li class="project reveal" data-tags="games">
+          <li class="project" data-tags="games">
             <div class="project-top"><span class="project-lang">C# · Unity 6</span></div>
             <h3><a href="https://github.com/DanielPuertaBernal/hexfall" target="_blank" rel="noopener">hexfall</a></h3>
             <p>3D arena fighting game: wizards duel on a floating island. Unity 6 (URP), gamepad-first, from 1v1 up to 1v3 against AI.</p>
           </li>
-          <li class="project reveal" data-tags="games">
+          <li class="project" data-tags="games">
             <div class="project-top"><span class="project-lang">Rust · Bevy</span></div>
             <h3><a href="https://github.com/DanielPuertaBernal/juego-sistemas-dinamicos" target="_blank" rel="noopener">juego-sistemas-dinamicos</a></h3>
             <p>A game written in Rust with Bevy and an ECS architecture, the final project for Dynamic Systems.</p>
           </li>
-          <li class="project reveal" data-tags="software">
+          <li class="project" data-tags="software">
             <div class="project-top"><span class="project-lang">TypeScript</span></div>
             <h3><a href="https://github.com/DanielPuertaBernal/reportes-app" target="_blank" rel="noopener">reportes-app</a></h3>
             <p>Turns Excel files of requests and events into interactive bar, line and pie charts.</p>
           </li>
-          <li class="project reveal" data-tags="software">
+          <li class="project" data-tags="software">
             <div class="project-top"><span class="project-lang">Kotlin · Android</span></div>
             <h3><a href="https://github.com/DanielPuertaBernal/inventario-movil" target="_blank" rel="noopener">inventario-movil</a></h3>
             <p>Android inventory app for a store: products, stock levels and movements.</p>
           </li>
-          <li class="project reveal" data-tags="software">
+          <li class="project" data-tags="software">
             <div class="project-top"><span class="project-lang">QML · Hyprland</span></div>
             <h3><a href="https://github.com/DanielPuertaBernal/omarchy-desktop-chibi" target="_blank" rel="noopener">omarchy-desktop-chibi</a></h3>
             <p>A chibi desktop pet that walks across your Hyprland desktop. Bring your own character with sprite strips.</p>
           </li>
         </ul>
-        <p class="more reveal"><a href="https://github.com/DanielPuertaBernal?tab=repositories" target="_blank" rel="noopener">More on GitHub <span aria-hidden="true">↗</span></a></p>
+        <p class="more"><a href="https://github.com/DanielPuertaBernal?tab=repositories" target="_blank" rel="noopener">More on GitHub <span aria-hidden="true">↗</span></a></p>
       </div>
     </section>
 
     <!-- STACK -->
     <section id="stack" class="section" aria-labelledby="stack-title">
       <div class="container">
-        <p class="kicker reveal">05 / stack</p>
-        <h2 id="stack-title" class="reveal">Tools I reach for.</h2>
+        <h2 id="stack-title">Tools I reach for.</h2>
         <div class="stack-grid">
-          <div class="stack-group reveal"><h3>Languages</h3><ul class="chips"><li><a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener noreferrer" aria-label="TypeScript documentation (opens in a new tab)">TypeScript</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" aria-label="JavaScript documentation (opens in a new tab)">JavaScript</a></li><li><a href="https://docs.oracle.com/en/java/" target="_blank" rel="noopener noreferrer" aria-label="Java documentation (opens in a new tab)">Java</a></li><li><a href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer" aria-label="Python documentation (opens in a new tab)">Python</a></li><li><a href="https://kotlinlang.org/docs/home.html" target="_blank" rel="noopener noreferrer" aria-label="Kotlin documentation (opens in a new tab)">Kotlin</a></li><li><a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener noreferrer" aria-label="C# documentation (opens in a new tab)">C#</a></li><li><a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener noreferrer" aria-label="Rust documentation (opens in a new tab)">Rust</a></li><li><a href="https://www.postgresql.org/docs/current/sql.html" target="_blank" rel="noopener noreferrer" aria-label="SQL documentation (PostgreSQL SQL language reference) (opens in a new tab)">SQL</a></li></ul></div>
-          <div class="stack-group reveal"><h3>Frameworks</h3><ul class="chips"><li><a href="https://angular.dev/overview" target="_blank" rel="noopener noreferrer" aria-label="Angular documentation (opens in a new tab)">Angular</a></li><li><a href="https://react.dev/learn" target="_blank" rel="noopener noreferrer" aria-label="React documentation (opens in a new tab)">React</a></li><li><a href="https://docs.spring.io/spring-boot/" target="_blank" rel="noopener noreferrer" aria-label="Spring Boot documentation (opens in a new tab)">Spring Boot</a></li><li><a href="https://expressjs.com/" target="_blank" rel="noopener noreferrer" aria-label="Express documentation (opens in a new tab)">Express</a></li><li><a href="https://knexjs.org/guide/" target="_blank" rel="noopener noreferrer" aria-label="Knex documentation (opens in a new tab)">Knex</a></li><li><a href="https://docs.streamlit.io/" target="_blank" rel="noopener noreferrer" aria-label="Streamlit documentation (opens in a new tab)">Streamlit</a></li><li><a href="https://docs.unity3d.com/Manual/index.html" target="_blank" rel="noopener noreferrer" aria-label="Unity documentation (opens in a new tab)">Unity</a></li><li><a href="https://bevy.org/learn/" target="_blank" rel="noopener noreferrer" aria-label="Bevy documentation (opens in a new tab)">Bevy</a></li></ul></div>
-          <div class="stack-group reveal"><h3>AI &amp; Data</h3><ul class="chips"><li><a href="https://www.tensorflow.org/api_docs" target="_blank" rel="noopener noreferrer" aria-label="TensorFlow documentation (opens in a new tab)">TensorFlow</a></li><li><a href="https://scikit-learn.org/stable/user_guide.html" target="_blank" rel="noopener noreferrer" aria-label="scikit-learn documentation (opens in a new tab)">scikit-learn</a></li><li><a href="https://pandas.pydata.org/docs/" target="_blank" rel="noopener noreferrer" aria-label="Pandas documentation (opens in a new tab)">Pandas</a></li><li><a href="https://docs.jupyter.org/en/latest/" target="_blank" rel="noopener noreferrer" aria-label="Jupyter documentation (opens in a new tab)">Jupyter</a></li><li><a href="https://docs.ollama.com/" target="_blank" rel="noopener noreferrer" aria-label="Ollama documentation (opens in a new tab)">Ollama</a></li><li><a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer" aria-label="MCP documentation (opens in a new tab)">MCP</a></li></ul></div>
-          <div class="stack-group reveal"><h3>Databases</h3><ul class="chips"><li><a href="https://www.postgresql.org/docs/" target="_blank" rel="noopener noreferrer" aria-label="PostgreSQL documentation (opens in a new tab)">PostgreSQL</a></li><li><a href="https://www.mongodb.com/docs/" target="_blank" rel="noopener noreferrer" aria-label="MongoDB documentation (opens in a new tab)">MongoDB</a></li><li><a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer" aria-label="MySQL documentation (opens in a new tab)">MySQL</a></li><li><a href="https://mariadb.com/docs/" target="_blank" rel="noopener noreferrer" aria-label="MariaDB documentation (opens in a new tab)">MariaDB</a></li><li><a href="https://learn.microsoft.com/en-us/sql/sql-server/" target="_blank" rel="noopener noreferrer" aria-label="SQL Server documentation (opens in a new tab)">SQL Server</a></li></ul></div>
-          <div class="stack-group reveal"><h3>Infrastructure</h3><ul class="chips"><li><a href="https://docs.kernel.org/" target="_blank" rel="noopener noreferrer" aria-label="Linux documentation (opens in a new tab)">Linux</a></li><li><a href="https://docs.docker.com/" target="_blank" rel="noopener noreferrer" aria-label="Docker documentation (opens in a new tab)">Docker</a></li><li><a href="https://docs.docker.com/engine/swarm/" target="_blank" rel="noopener noreferrer" aria-label="Docker Swarm documentation (opens in a new tab)">Docker Swarm</a></li><li><a href="https://docs.portainer.io/" target="_blank" rel="noopener noreferrer" aria-label="Portainer documentation (opens in a new tab)">Portainer</a></li><li><a href="https://nginx.org/en/docs/" target="_blank" rel="noopener noreferrer" aria-label="Nginx documentation (opens in a new tab)">Nginx</a></li><li><a href="https://caddyserver.com/docs/" target="_blank" rel="noopener noreferrer" aria-label="Caddy documentation (opens in a new tab)">Caddy</a></li><li><a href="https://github.com/minio/minio/tree/master/docs" target="_blank" rel="noopener noreferrer" aria-label="MinIO documentation on GitHub (opens in a new tab)">MinIO</a></li><li><a href="https://glitchtip.com/documentation/" target="_blank" rel="noopener noreferrer" aria-label="GlitchTip documentation (opens in a new tab)">GlitchTip</a></li><li><a href="https://www.windmill.dev/docs/intro" target="_blank" rel="noopener noreferrer" aria-label="Windmill documentation (opens in a new tab)">Windmill</a></li></ul></div>
-          <div class="stack-group reveal"><h3>Practices</h3><ul class="chips"><li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP" target="_blank" rel="noopener noreferrer" aria-label="REST APIs: HTTP documentation on MDN (opens in a new tab)">REST APIs</a></li><li><a href="https://www.rabbitmq.com/docs" target="_blank" rel="noopener noreferrer" aria-label="RabbitMQ documentation (opens in a new tab)">RabbitMQ</a></li><li><a href="https://www.domainlanguage.com/ddd/" target="_blank" rel="noopener noreferrer" aria-label="Domain-Driven Design reference by Eric Evans (opens in a new tab)">DDD</a></li><li><a href="https://refactoring.guru/design-patterns" target="_blank" rel="noopener noreferrer" aria-label="Design patterns reference on Refactoring.Guru (opens in a new tab)">Design patterns</a></li><li><a href="https://docs.junit.org/current/user-guide/" target="_blank" rel="noopener noreferrer" aria-label="JUnit documentation (opens in a new tab)">JUnit</a></li><li><a href="https://learning.postman.com/docs/" target="_blank" rel="noopener noreferrer" aria-label="Postman documentation (opens in a new tab)">Postman</a></li><li><a href="https://swagger.io/docs/" target="_blank" rel="noopener noreferrer" aria-label="Swagger documentation (opens in a new tab)">Swagger</a></li><li><a href="https://docs.github.com/en/actions" target="_blank" rel="noopener noreferrer" aria-label="GitHub Actions documentation (opens in a new tab)">GitHub Actions</a></li><li><a href="https://docs.gitea.com/usage/actions/overview" target="_blank" rel="noopener noreferrer" aria-label="Gitea Actions documentation (opens in a new tab)">Gitea Actions</a></li></ul></div>
+          <div class="stack-group"><h3>Languages</h3><ul class="chips"><li><a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener noreferrer" aria-label="TypeScript documentation (opens in a new tab)">TypeScript</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" aria-label="JavaScript documentation (opens in a new tab)">JavaScript</a></li><li><a href="https://docs.oracle.com/en/java/" target="_blank" rel="noopener noreferrer" aria-label="Java documentation (opens in a new tab)">Java</a></li><li><a href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer" aria-label="Python documentation (opens in a new tab)">Python</a></li><li><a href="https://kotlinlang.org/docs/home.html" target="_blank" rel="noopener noreferrer" aria-label="Kotlin documentation (opens in a new tab)">Kotlin</a></li><li><a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener noreferrer" aria-label="C# documentation (opens in a new tab)">C#</a></li><li><a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener noreferrer" aria-label="Rust documentation (opens in a new tab)">Rust</a></li><li><a href="https://www.postgresql.org/docs/current/sql.html" target="_blank" rel="noopener noreferrer" aria-label="SQL documentation (PostgreSQL SQL language reference) (opens in a new tab)">SQL</a></li></ul></div>
+          <div class="stack-group"><h3>Frameworks</h3><ul class="chips"><li><a href="https://angular.dev/overview" target="_blank" rel="noopener noreferrer" aria-label="Angular documentation (opens in a new tab)">Angular</a></li><li><a href="https://react.dev/learn" target="_blank" rel="noopener noreferrer" aria-label="React documentation (opens in a new tab)">React</a></li><li><a href="https://docs.spring.io/spring-boot/" target="_blank" rel="noopener noreferrer" aria-label="Spring Boot documentation (opens in a new tab)">Spring Boot</a></li><li><a href="https://expressjs.com/" target="_blank" rel="noopener noreferrer" aria-label="Express documentation (opens in a new tab)">Express</a></li><li><a href="https://knexjs.org/guide/" target="_blank" rel="noopener noreferrer" aria-label="Knex documentation (opens in a new tab)">Knex</a></li><li><a href="https://docs.streamlit.io/" target="_blank" rel="noopener noreferrer" aria-label="Streamlit documentation (opens in a new tab)">Streamlit</a></li><li><a href="https://docs.unity3d.com/Manual/index.html" target="_blank" rel="noopener noreferrer" aria-label="Unity documentation (opens in a new tab)">Unity</a></li><li><a href="https://bevy.org/learn/" target="_blank" rel="noopener noreferrer" aria-label="Bevy documentation (opens in a new tab)">Bevy</a></li></ul></div>
+          <div class="stack-group"><h3>AI &amp; Data</h3><ul class="chips"><li><a href="https://www.tensorflow.org/api_docs" target="_blank" rel="noopener noreferrer" aria-label="TensorFlow documentation (opens in a new tab)">TensorFlow</a></li><li><a href="https://scikit-learn.org/stable/user_guide.html" target="_blank" rel="noopener noreferrer" aria-label="scikit-learn documentation (opens in a new tab)">scikit-learn</a></li><li><a href="https://pandas.pydata.org/docs/" target="_blank" rel="noopener noreferrer" aria-label="Pandas documentation (opens in a new tab)">Pandas</a></li><li><a href="https://docs.jupyter.org/en/latest/" target="_blank" rel="noopener noreferrer" aria-label="Jupyter documentation (opens in a new tab)">Jupyter</a></li><li><a href="https://docs.ollama.com/" target="_blank" rel="noopener noreferrer" aria-label="Ollama documentation (opens in a new tab)">Ollama</a></li><li><a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer" aria-label="MCP documentation (opens in a new tab)">MCP</a></li></ul></div>
+          <div class="stack-group"><h3>Databases</h3><ul class="chips"><li><a href="https://www.postgresql.org/docs/" target="_blank" rel="noopener noreferrer" aria-label="PostgreSQL documentation (opens in a new tab)">PostgreSQL</a></li><li><a href="https://www.mongodb.com/docs/" target="_blank" rel="noopener noreferrer" aria-label="MongoDB documentation (opens in a new tab)">MongoDB</a></li><li><a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer" aria-label="MySQL documentation (opens in a new tab)">MySQL</a></li><li><a href="https://mariadb.com/docs/" target="_blank" rel="noopener noreferrer" aria-label="MariaDB documentation (opens in a new tab)">MariaDB</a></li><li><a href="https://learn.microsoft.com/en-us/sql/sql-server/" target="_blank" rel="noopener noreferrer" aria-label="SQL Server documentation (opens in a new tab)">SQL Server</a></li></ul></div>
+          <div class="stack-group"><h3>Infrastructure</h3><ul class="chips"><li><a href="https://docs.kernel.org/" target="_blank" rel="noopener noreferrer" aria-label="Linux documentation (opens in a new tab)">Linux</a></li><li><a href="https://docs.docker.com/" target="_blank" rel="noopener noreferrer" aria-label="Docker documentation (opens in a new tab)">Docker</a></li><li><a href="https://docs.docker.com/engine/swarm/" target="_blank" rel="noopener noreferrer" aria-label="Docker Swarm documentation (opens in a new tab)">Docker Swarm</a></li><li><a href="https://docs.portainer.io/" target="_blank" rel="noopener noreferrer" aria-label="Portainer documentation (opens in a new tab)">Portainer</a></li><li><a href="https://nginx.org/en/docs/" target="_blank" rel="noopener noreferrer" aria-label="Nginx documentation (opens in a new tab)">Nginx</a></li><li><a href="https://caddyserver.com/docs/" target="_blank" rel="noopener noreferrer" aria-label="Caddy documentation (opens in a new tab)">Caddy</a></li><li><a href="https://github.com/minio/minio/tree/master/docs" target="_blank" rel="noopener noreferrer" aria-label="MinIO documentation on GitHub (opens in a new tab)">MinIO</a></li><li><a href="https://glitchtip.com/documentation/" target="_blank" rel="noopener noreferrer" aria-label="GlitchTip documentation (opens in a new tab)">GlitchTip</a></li><li><a href="https://www.windmill.dev/docs/intro" target="_blank" rel="noopener noreferrer" aria-label="Windmill documentation (opens in a new tab)">Windmill</a></li></ul></div>
+          <div class="stack-group"><h3>Practices</h3><ul class="chips"><li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP" target="_blank" rel="noopener noreferrer" aria-label="REST APIs: HTTP documentation on MDN (opens in a new tab)">REST APIs</a></li><li><a href="https://www.rabbitmq.com/docs" target="_blank" rel="noopener noreferrer" aria-label="RabbitMQ documentation (opens in a new tab)">RabbitMQ</a></li><li><a href="https://www.domainlanguage.com/ddd/" target="_blank" rel="noopener noreferrer" aria-label="Domain-Driven Design reference by Eric Evans (opens in a new tab)">DDD</a></li><li><a href="https://refactoring.guru/design-patterns" target="_blank" rel="noopener noreferrer" aria-label="Design patterns reference on Refactoring.Guru (opens in a new tab)">Design patterns</a></li><li><a href="https://docs.junit.org/current/user-guide/" target="_blank" rel="noopener noreferrer" aria-label="JUnit documentation (opens in a new tab)">JUnit</a></li><li><a href="https://learning.postman.com/docs/" target="_blank" rel="noopener noreferrer" aria-label="Postman documentation (opens in a new tab)">Postman</a></li><li><a href="https://swagger.io/docs/" target="_blank" rel="noopener noreferrer" aria-label="Swagger documentation (opens in a new tab)">Swagger</a></li><li><a href="https://docs.github.com/en/actions" target="_blank" rel="noopener noreferrer" aria-label="GitHub Actions documentation (opens in a new tab)">GitHub Actions</a></li><li><a href="https://docs.gitea.com/usage/actions/overview" target="_blank" rel="noopener noreferrer" aria-label="Gitea Actions documentation (opens in a new tab)">Gitea Actions</a></li></ul></div>
         </div>
-        <p class="langs reveal">Languages: <strong>Spanish</strong> (native) · <strong>English</strong> (intermediate)</p>
-      </div>
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
-          <span>Spring Boot</span><span>Angular</span><span>Docker Swarm</span><span>Ollama</span><span>PostgreSQL</span><span>Caddy</span><span>React</span><span>TensorFlow</span><span>RabbitMQ</span><span>Rust</span><span>GitHub Actions</span><span>Kotlin</span>
-          <span>Spring Boot</span><span>Angular</span><span>Docker Swarm</span><span>Ollama</span><span>PostgreSQL</span><span>Caddy</span><span>React</span><span>TensorFlow</span><span>RabbitMQ</span><span>Rust</span><span>GitHub Actions</span><span>Kotlin</span>
-        </div>
+        <p class="langs">Languages: <strong>Spanish</strong> (native) · <strong>English</strong> (intermediate)</p>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="section contact" aria-labelledby="contact-title">
       <div class="container">
-        <p class="kicker reveal">06 / contact</p>
-        <h2 id="contact-title" class="reveal">Let's build something.</h2>
-        <p class="contact-lead reveal">Open to internships, freelance projects and collaborations in software, AI and infrastructure.</p>
-        <a class="contact-mail reveal" href="mailto:danielpuerta5789@gmail.com">danielpuerta5789@gmail.com</a>
-        <ul class="socials reveal">
+        <h2 id="contact-title">Let’s build something.</h2>
+        <p class="contact-lead">Open to internships, freelance projects and collaborations in software, AI and infrastructure.</p>
+        <a class="contact-mail" href="mailto:danielpuerta5789@gmail.com">danielpuerta5789@gmail.com</a>
+        <ul class="socials">
           <li><a href="https://www.linkedin.com/in/danielpuertabernal" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.66 4.79 6.12V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg>LinkedIn</a></li>
           <li><a href="https://github.com/DanielPuertaBernal" target="_blank" rel="noopener">
@@ -391,6 +376,6 @@
     <p>© <span id="year">2026</span> Daniel Puerta Bernal · Built by hand with HTML, CSS &amp; vanilla JS · Rionegro, Colombia</p>
   </footer>
 
-  <script src="main.js?v=6" defer></script>
+  <script src="main.js?v=7" defer></script>
 </body>
 </html>
