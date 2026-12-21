@@ -19,7 +19,7 @@ Static HTML, CSS and vanilla JS on GitHub Pages. No framework, no build step, no
 
 ## Product Purpose
 
-A personal site for Daniel Puerta Bernal, Systems Engineering student at Universidad Católica de Oriente (Rionegro, Antioquia, Colombia), currently doing his IT internship there. It makes a skeptical reader believe four things quickly: he ships real software, he can run it in production on Linux, he works with AI tooling in practice, and he is easy to contact. Success is a CV download or an email.
+A personal site for Daniel Puerta Bernal, Systems Engineering student at Universidad Católica de Oriente (Rionegro, Antioquia, Colombia), currently doing his IT internship there. It makes a skeptical reader believe four things quickly: he ships real full-stack software (Angular and Django), he can run it in production on Linux (DevOps), he uses AI as a complement to engineering rather than the headline, and he is easy to contact. Success is a CV download or an email.
 
 ## Positioning
 
@@ -27,7 +27,7 @@ His work comes from real operating conditions: an institution's classroom, key a
 
 ## Operating Context
 
-He works in the terminal on Arch Linux (Omarchy, Hyprland). The stack spans AI tooling (coding agents, local LLMs with Ollama, MCP), full-stack (Angular, Django Ninja, Spring Boot, Node), Linux servers (Docker Swarm, Caddy, Nginx, Gitea and GitHub Actions) and games (Unity, Rust with Bevy). Rionegro is in the Andean highlands of Antioquia. Spanish is his native language; the site is written in English for international recruiters, with a Spanish CV also offered.
+He works in the terminal on Arch Linux (Omarchy, Hyprland). Positioning (aligned with his LinkedIn): full-stack (Angular, Django, Django Ninja, Spring Boot, Node) and DevOps (Docker, Docker Swarm, Caddy, Nginx, Gitea and GitHub Actions) are the core; AI (coding agents, local LLMs with Ollama, MCP) is a complement; games (Unity, Rust with Bevy) are on the side. Rionegro is in the Andean highlands of Antioquia. Spanish is his native language; the site is written in English for international recruiters, with a Spanish CV also offered.
 
 ## Capabilities and Constraints
 

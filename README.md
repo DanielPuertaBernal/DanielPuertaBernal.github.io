@@ -1,6 +1,6 @@
 # DanielPuertaBernal.github.io
 
-Personal site of Daniel Puerta Bernal: AI tooling, software development and infrastructure, set as a working logbook (paper, ink and one vermilion pen).
+Personal site of Daniel Puerta Bernal: full-stack development (Angular, Django) and DevOps (Docker, Linux, CI/CD), set as a working logbook (paper, ink and one vermilion pen).
 
 Live: https://danielpuertabernal.github.io
 
