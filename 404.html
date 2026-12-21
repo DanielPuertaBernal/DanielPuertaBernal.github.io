@@ -6,8 +6,8 @@
   <title>Not found · Daniel Puerta Bernal</title>
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#1a1b26" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#e1e2e7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111726" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5efe2" media="(prefers-color-scheme: light)">
   <script>
     (function () {
       var t = null;
@@ -15,28 +15,34 @@
       if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
     })();
   </script>
-  <link rel="icon" href="/assets/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon.svg?v=4" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>
-    :root { --bg: #1a1b26; --fg: #c0caf5; --muted: #a9b1d6; --link: #7dcfff; --a: #7aa2f7; --b: #7dcfff; --c: #bb9af7; color-scheme: dark; }
-    :root[data-theme="light"] { --bg: #e1e2e7; --fg: #3257ad; --muted: #4c5a8a; --link: #006283; --a: #2159a7; --b: #006283; --c: #713eb4; color-scheme: light; }
+    @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("/assets/fonts/newsreader-latin.woff2") format("woff2"); }
+    @font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400 600; font-display: swap; src: url("/assets/fonts/newsreader-italic-latin.woff2") format("woff2"); }
+    @font-face { font-family: "IBM Plex Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("/assets/fonts/ibm-plex-mono-400-latin.woff2") format("woff2"); }
+    :root { --paper: #111726; --ink: #eee6d3; --soft: #a9adb8; --accent: #f39a63; color-scheme: dark; }
+    :root[data-theme="light"] { --paper: #f5efe2; --ink: #1c2234; --soft: #4b5266; --accent: #b3341a; color-scheme: light; }
     @media (prefers-color-scheme: light) {
-      :root:not([data-theme]) { --bg: #e1e2e7; --fg: #3257ad; --muted: #4c5a8a; --link: #006283; --a: #2159a7; --b: #006283; --c: #713eb4; color-scheme: light; }
+      :root:not([data-theme]) { --paper: #f5efe2; --ink: #1c2234; --soft: #4b5266; --accent: #b3341a; color-scheme: light; }
     }
-    body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: var(--bg); color: var(--fg);
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; text-align: center; padding: 1rem; }
-    img { width: 72px; height: 72px; margin: 0 auto 1rem; display: block; }
-    h1 { font-size: clamp(3rem, 12vw, 6rem); margin: 0; background: linear-gradient(110deg, var(--a), var(--b), var(--c));
-      -webkit-background-clip: text; background-clip: text; color: transparent; }
-    p { color: var(--muted); }
-    a { color: var(--link); }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; align-content: center; padding: 2rem clamp(1.25rem, 6vw, 5rem);
+      background: var(--paper); color: var(--ink); font-family: "Newsreader", Georgia, serif; font-size: 1.1875rem; line-height: 1.6; }
+    main { max-width: 40rem; }
+    .code { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.8125rem; color: var(--soft); margin: 0 0 1rem; }
+    h1 { margin: 0; font-weight: 500; font-style: italic; font-size: clamp(2.75rem, 9vw, 5rem); line-height: 1; letter-spacing: -0.03em; }
+    p { margin: 1.25rem 0 0; color: var(--soft); }
+    a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 0.25em; text-decoration-color: var(--accent); }
+    a:hover { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   </style>
 </head>
 <body>
   <main>
-    <img src="/assets/favicon.svg?v=3" alt="">
-    <h1>404</h1>
-    <p>❯ route not found</p>
-    <p><a href="/">cd ~/home</a></p>
+    <p class="code">404 · no such entry</p>
+    <h1>This page isn’t in the log.</h1>
+    <p>The address may be mistyped, or the page has moved. <a href="/">Back to the start</a>.</p>
   </main>
 </body>
 </html>

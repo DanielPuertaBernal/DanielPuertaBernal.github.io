@@ -1,19 +1,20 @@
 # DanielPuertaBernal.github.io
 
-Personal developer portfolio of Daniel Puerta Bernal: AI, software development and infrastructure.
+Personal site of Daniel Puerta Bernal: AI tooling, software development and infrastructure, set as a working logbook (paper, ink and one vermilion pen).
 
 Live: https://danielpuertabernal.github.io
 
 ## Stack
 
-Plain HTML, CSS and vanilla JavaScript. No build step, no frameworks, no tracking.
-Fonts come from Google Fonts (Space Grotesk, JetBrains Mono).
+Plain HTML, CSS and vanilla JavaScript. No build step, no frameworks, no tracking. Fonts are self-hosted
+(Newsreader and IBM Plex Mono, both SIL OFL 1.1).
 
-- `index.html` — single-page content (semantic sections, meta + Open Graph tags)
-- `styles.css` — dark theme, layout, animations, `prefers-reduced-motion` support
-- `main.js` — theme toggle, one-shot terminal typing (click to skip), project filters, mobile menu
-- `assets/` — favicon and Open Graph image
-- `404.html` — not-found page
+- `index.html`: single-page content (semantic sections, meta and Open Graph tags)
+- `styles.css`: design tokens, layout, light and dark themes, `prefers-reduced-motion` support
+- `main.js`: theme toggle, local Rionegro clock, project filters (state in `?filter=`), mobile menu
+- `assets/`: fonts, favicons, project images, CVs and the Open Graph image
+- `404.html`: not-found page
+- `PRODUCT.md` and `DESIGN.md`: product context and the design system (not deployed)
 
 ## Run locally
 
